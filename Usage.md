@@ -3,7 +3,7 @@ Generally the plugin should quietly work in the background. However, if you have
 ![Open CLion](https://dl.dropboxusercontent.com/u/118962/Unreal/CLion/clion-open-clion.png)
 
 ##Generate CMakeList##
-This will manually write out the CMakeList file to the project, once you do this once, you really never will need to do it again.
+This will manually write out the CMakeList file to the project.
 
 ##Open CLion##
-This will write out the CMakeList file and open CLion with the project.
+This will open CLion with the project.
