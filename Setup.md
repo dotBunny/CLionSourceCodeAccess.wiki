@@ -7,5 +7,6 @@ After you have the plugin turned on, you will need to setup Unreal to use it as 
 ![Unreal Editor Preferences](https://dl.dropboxusercontent.com/u/118962/Unreal/CLion/clion-editor-preferences.png)
 
 The next step is to setup the plugins settings by going to your Project Settings window. Near the bottom is the CLion settings (under Programming). 
+![CLion Project Settings](https://dl.dropboxusercontent.com/u/118962/Unreal/CLion/clion-project-settings.png)
 
-### MORE TO COME ###
+Most of these settings attempt to automatically set themselves, however the logic is still fuzzy. All that is required currently is the path to the _mono_ executable (when on any platform outside of Windows), and the path to the _clion_ executable.
