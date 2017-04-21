@@ -9,3 +9,8 @@ This is just a start to the plugin, obviously its feature set will expand over t
 1. [Setup](https://github.com/dotBunny/CLionSourceCodeAccess/wiki/Setup)
 2. [Usage](https://github.com/dotBunny/CLionSourceCodeAccess/wiki/Usage)
 3. [CMakeList](https://github.com/dotBunny/CLionSourceCodeAccess/wiki/Generated-CMakeLists-File)
+
+## Usage Walkthrough
+
+<iframe src="https://player.vimeo.com/video/214201769" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+
